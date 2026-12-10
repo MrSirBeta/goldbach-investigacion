@@ -1,0 +1,9 @@
+D = 0.00720795926951467 ; 2D-J/64 = 0.0137324970222745
+Productos de triangulos y simetria: 201
+Transformadas del peso de Montgomery: 40
+Identidades reflejadas y CRT: 564
+Promedio discreto de R_d(N)/N ponderado por N (limite teorico 2D = 0.0144159185):
+X= 1000: 0.0144072722 ; diferencia con limite: -0.0000086463
+X= 4000: 0.0144331299 ; diferencia con limite: +0.0000172113
+X=16000: 0.0144325165 ; diferencia con limite: +0.0000165980
+Todas las aserciones auxiliares superadas. No se prueban O5 ni O6.

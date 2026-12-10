@@ -1,0 +1,7 @@
+Caracteres: 80 modulos, incluidas potencias primas e inducidos; 240 vectores complejos para (20.5). OK
+300 ventanas: identidad de solapamiento y cota de masa (20.3). OK
+Constantes exactas: meseta 13/120; margen R_c/N >= 0.00065536 antes del error asintotico. OK
+Modelo artificial: Q=210, X=420000, seleccionados=32388, objetivos pares=105001.
+  Unico cero del conteo sin peso en el intervalo: 420000; minimo de los otros conteos: 2379.
+  Modelo sintetico; NO son primos ni una verificacion de Goldbach. Se usa FFT redondeada y 5 contrastes directos.
+Todas las aserciones ejecutadas pasaron.

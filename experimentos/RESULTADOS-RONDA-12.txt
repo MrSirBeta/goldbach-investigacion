@@ -1,0 +1,7 @@
+Euler product vs divisor expansion: 1500
+Finite CRT means: 180
+Finite CRT Gram entries: 630
+Mixed AP coefficients: 5000
+Finite Gram quadratic forms: 120
+Total exact checks: 7430
+All assertions passed. No tests of GRH, asymptotic bounds, prime-pair deviations or Goldbach proof.

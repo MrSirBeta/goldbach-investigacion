@@ -1,0 +1,7 @@
+Algebra, margen y contraejemplo sintetico: 3286 pruebas; min D/I=0.123077877
+Ventana k=4: masa g/Delta=0.598022421, norma f^2/Delta=0.418044527
+Ventana k=8: masa g/Delta=0.565309727, norma f^2/Delta=0.442235448
+Ventana k=16: masa g/Delta=0.544402479, norma f^2/Delta=0.459219070
+Ventana k=32: masa g/Delta=0.530575872, norma f^2/Delta=0.471186146
+Poisson: 20 nucleos sinteticos; max error absoluto/N^2=4.241e-12
+OK. Solo comprobaciones algebraicas/sinteticas; no es una prueba de Goldbach.

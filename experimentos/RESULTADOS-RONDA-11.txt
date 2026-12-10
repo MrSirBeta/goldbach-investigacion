@@ -1,0 +1,9 @@
+Vaughan identities: 25000
+rational totient corrections: 1000
+restricted Mertens identities: 200
+local pair factors: 1701
+large-prime branch identities: 2000
+weighted cases (3 identities each): 12
+Gram identities: 6
+All implemented assertions passed.
+Triangular test weight only; no Riemann zeros, asymptotic estimates, or universal positivity tested.

@@ -1,0 +1,9 @@
+Ronda 14: pruebas auxiliares reproducibles
+Cuenta de caracteres por conductor (inversion, enteros): 1000
+Fase, estacionariedad, segunda derivada y alias (grupos racionales): 1000
+Desigualdad de muestreo (funciones afines): 1000
+Normalizacion numerica de g: 1
+Cambios de variable logaritmicos (frecuencias sinteticas): 48
+Maxima discrepancia numerica del cambio de variable: 1.467e-12
+Todas las aserciones implementadas pasaron.
+No son pruebas de (30.2), de las cotas asintoticas, de GRH, de O13 ni de Goldbach.

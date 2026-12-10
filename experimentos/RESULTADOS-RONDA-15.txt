@@ -1,0 +1,13 @@
+Ronda 15: comprobaciones auxiliares reproducibles
+Parseval multiplicativo y Gram local (grupos): 240
+Mascara de coprimalidad con primos reales: 3993
+Conteo de inductores y maximo por modulo: 1000
+Gram: inclusion-exclusion, modulos cercanos y orbitas (grupos): 600
+Identidades racionales de fase y desplazamientos (grupos): 1600
+Presupuestos de corte por altura y conductor: 400
+Coeficientes de Vaughan en semiprimos reales: 1500
+TOTAL DE GRUPOS: 9333
+Clases exteriores prohibidas examinadas: 2360
+Error maximo absoluto de Parseval (coma flotante): 1.819e-12
+Todas las aserciones pasaron. Sin evaluacion de ceros reales de funciones L.
+No certifica estimaciones asintoticas, GRH, O14 ni Goldbach.

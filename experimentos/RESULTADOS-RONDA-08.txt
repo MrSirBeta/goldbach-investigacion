@@ -1,0 +1,12 @@
+homometric base: 1
+homometric expanded: 6
+modular marginals: 21
+sliding interval energy: 42
+constant inequalities: 3
+rational weights: 1001
+exact covariance identity: 148
+prime interval transfer: 530
+Total independent assertion groups: 1752
+Restricted prime samples with R_I < X/8: 21 of 530
+All implemented checks passed. No real zeta zeros were computed.
+Finite checks do not prove O7 or GRH.

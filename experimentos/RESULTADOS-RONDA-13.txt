@@ -1,0 +1,8 @@
+Ronda 13: comprobaciones exactas (aritmetica racional o entera)
+Gram firmado frente al promedio periodico: 150
+Agrupacion y desigualdad de Parseval por modo: 384
+Seleccion de un entero por ventana: 1000
+Ventanas consecutivas disjuntas: 1000
+Pares de factores asociados a potencias primas: 2503
+Todas las aserciones implementadas pasaron.
+No se comprobaron GRH, cotas asintoticas, ceros reales ni O11/O12.

@@ -1,0 +1,11 @@
+Identidades simbolicas: derivadas de fase, ejemplo cubico, I, J y constantes correctas.
+I=8/45, J=124/2835, J/64=31/45360, J/128=31/90720
+Cota limite U_N: -0.0218805115; meta: -0.0088888889
+Cota limite F_N: -0.0006834215; meta: -0.0003417108
+Geometria de soportes: 8000 centros; 1663 solapamientos; todos conservan m+r=N.
+Fase estacionaria: error absoluto escalado por S^(3/2)/log(2S).
+S= 200; 13 posiciones, maximo=2.01707837
+S=1000; 13 posiciones, maximo=1.62502453
+S=4000; 13 posiciones, maximo=1.76240293
+39 integrales de frecuencias sinteticas: sin fallos de consistencia en esta muestra.
+No se calcularon ceros reales, ni se verificaron las desigualdades globales O5 u O6.

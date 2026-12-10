@@ -1,0 +1,11 @@
+N=10,000; G(N)=16743.136806; G_perturbado=0.000000
+  energia simetrica=49071.260845; incremento antisimetrico=16743.136806
+  pruebas=299,970; discrepancia maxima=145.427457; max discrepancia/cota=0.389198; violaciones=0
+N=65,536; G(N)=87126.522611; G_perturbado=0.000000
+  energia simetrica=372509.786100; incremento antisimetrico=87126.522611
+  contraste caracteres pares-impares=87126.522611; perturbado=-0.000000
+  pruebas=1,966,050; discrepancia maxima=389.752950; max discrepancia/cota=0.412431; violaciones=0
+N=100,000; G(N)=176154.325296; G_perturbado=0.000000
+  energia simetrica=612295.095735; incremento antisimetrico=176154.325296
+  pruebas=2,999,970; discrepancia maxima=378.882639; max discrepancia/cota=0.455813; violaciones=0
+OK: identidades y cotas de las realizaciones examinadas. No es una prueba universal.
