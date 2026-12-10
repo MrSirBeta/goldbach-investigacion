@@ -1,0 +1,23 @@
+# Historia reconstruida del programa
+
+Esta síntesis recupera las líneas de investigación del intercambio original y de las dos versiones locales anteriores; no pretende ser una transcripción literal de todos los mensajes.
+
+1. Goldbach fuerte: todo N par >=4 es suma de dos primos. La débil (Helfgott) representa impares >5 mediante tres primos. La fuerte implica la débil restando 3; la recíproca no se obtiene fijando arbitrariamente un sumando. La convolución ternaria positiva no obliga a cada coeficiente binario a ser positivo. Chen y la barrera de paridad motivan abandonar una criba elemental como único método.
+2. Riemann: simetrías de la zeta completada y centro 1/2. La ecuación funcional por sí misma permite cuartetos fuera de la recta. El principio Hilbert–Pólya es una motivación; asignar diagonalmente los ceros ya conocidos a un operador autoadjunto no demuestra RH ni Goldbach. En el proyecto se asume RH y, separadamente, GRH.
+3. Li–Liu: programa de operadores residuales compactos y autoadjuntos, hipótesis espectrales R y S, y propuesta de reemplazar el control global de norma por una forma cuadrática en una dirección específica. La noticia institucional de noviembre de 2026 y las refutaciones reportadas se separan de nuestras demostraciones (bibliografía y frontera).
+4. Fórmula explícita: pasar de primos a von Mangoldt, reconstruir saltos por ceros y eliminar potencias con Möbius. La convolución de dos reconstrucciones conduce a una suma doble. Fórmulas de Cesàro de Languasco–Zaccagnini confirman el papel de sumas de ceros, pero son promedios, no conteos puntuales.
+5. Operador de reflexión $J_N$, proyecciones simétrica y antisimétrica, matriz positiva $B_N^2$. La positividad semidefinida es automática; la traza estrictamente positiva equivale al problema. Se introdujeron $H_+,H_-$ y núcleos de interacción dependientes de ambas frecuencias, con integral beta y fase estacionaria como aproximaciones continuas.
+6. Montgomery: correlación de diferencias de ceros, repulsión local y modelo GUE. La proyección de una medida conjunta sobre la diferencia pierde información de suma. Goldston–Montgomery vincula correlaciones y varianza en intervalos cortos; esto no identifica las correlaciones aditivas reflejadas. Se conserva la estructura modular por el teorema chino del resto.
+7. Dirichlet: familia $H_\chi$, caracteres y ortogonalidad, matriz bilineal de correlaciones, arcos mayores/menores y norma de operador. Se propuso desacoplamiento diagonal/no diagonal. La gran criba no proporciona por sí sola la ganancia puntual requerida. Un antecedente directo es Languasco–Perelli (1996).
+8. Cuarto momento: operador de cuatro frecuencias; resonancias triviales y no triviales. Un cuarto momento del error (que ya es cuadrático en primos) puede contener ocho factores. Se introdujo Parseval, momentos superiores, conjunto excepcional, Hausdorff–Young y control unilateral de la cola negativa. El criterio suficiente es condicional y no se dedujo de Montgomery.
+9. Rondas A/B 01 y 02: Wick/cumulantes no implican gaussianidad; pérdida de fase; resonancias abundantes; certificados mediante pesos, intersección, aproximación en norma y fórmula explícita truncada. Las actas originales están en `archivo/`.
+10. Ronda 03: confrontación con literatura 1996, 2026 y Li–Liu; identidad exacta de energía de caracteres pares/impares módulo N; reducción a covarianza unilateral suave; construcción de un modelo que conserva las masas reflejadas y la distribución lineal dentro del error GRH, mientras destruye Goldbach para un objetivo fijo. La última construcción no refuta ninguna conjetura sobre primos genuinos.
+
+## Correcciones que deben conservarse
+
+- RH no implica GRH; la prueba formal anunciada el 20-11-2026 se presenta como tal y no se usa como una prueba propia. Clay seguía evaluando el problema el 04-12-2026.
+- No confundir $R(N)$ (von Mangoldt, con potencias) con $G(N)$ (solo primos). No confundir la matriz de reflexión con la matriz de arcos menores.
+- La matriz de Goldbach es cuadrática/bilineal, no necesariamente hermitiana en base de caracteres. Los productos conjugados en la identidad de paridad son una formulación distinta y exacta.
+- La fórmula de Cesàro usa el peso $(1-n/N)^k/\Gamma(k+1)$; sin normalizar por $N^k$ se obtienen potencias diferentes.
+- En el modelo Li–Liu, la hipótesis R fue reportada como refutada formalmente; no usar R como objetivo viable sin resolver esa objeción. S permanece abierta según las fuentes consultadas.
+- Una cota asintótica eventual, incluso demostrada, requiere comprobar todos los pares restantes. Para una prueba universal con verificación finita debe existir un umbral efectivo cubierto por ella.
