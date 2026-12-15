@@ -1,4 +1,49 @@
+# v0.21 — Migración inicial a Lean 4
+
+- Conservación de v0.20 y creación de un proyecto Lake/Mathlib.
+- Traducción de identidades finitas, funciones aritméticas, reflexión, núcleos de caracteres, fibras y objetivos espectrales.
+- Separación de pruebas candidatas, especificaciones analíticas y consecuencias condicionales.
+- CI de GitHub y auditoría estática. No se ha compilado Lean ni modificado el repositorio remoto.
+
+---
+
+## 0.20 — 2026-12-11
+- Formulas explicitas uniformes para el sector impar y los cuadrados, con correcciones de Euler y triviales explicitas (50).
+- Cota mixta O(N^(-1/4) log^2 N) y segundo momento del espectro reescalado bajo GRH.
+- Peso emparejado U(t)=2 t^(1/4) W(t) y criterio de comparacion espectral O20 (51); variante con error de transferencia N^(1/3) log^2 N y diagonal exacta (O21).
+- Proyeccion exacta por fibras de chi -> chi^2 y criterio parcial O22 (52).
+- 11.434 aserciones numericas auxiliares; se conserva el ZIP completo previo. No se estima el residuo O19 ni se resuelve Goldbach. Sin actualizacion remota.
+
+## 0.19 — 2026-12-11
+- Factorización de la serie singular torcida mediante caracteres cuadrados, residuos en s=1 y s=2, expansión radial de módulo fijo (47).
+- Certificados de signo por reflexión de clases; identificación de formas indefinidas (48).
+- Cota colectiva bajo GRH para denominadores hasta casi raíz de X, con parte de Lambert incondicional (49). Complemento pendiente.
+- Comparación bibliográfica, incluida la publicación del preprint de Liu del 10 de diciembre de 2026. No se reivindica originalidad.
+- Seis ciclos documentados y 55.230 comprobaciones finitas; sin certificación asintótica ni actualización remota.
+
+## 0.18 — 2026-12-11
+- Identidad de Laplace y estructura cuadrática bajo RH; positividad suavizada liminf >=1/2, incluso sin RH.
+- Separación de las tres escalas y residuos de Abel de la serie de K_o; no se prueba una frontera natural completa.
+- Cota angular bajo RH O(Xh log² X+1) para el residuo centrado alrededor de 0 y 1/2; prueba incondicional del componente aritmético de Lambert.
+- Obstrucción por transferencia de masa en índices diádicos; no es un modelo de primos ni un contraejemplo a Goldbach.
+- 4.129 comprobaciones auxiliares ejecutadas; 8 ceros numéricos y sumas truncadas sobre primos. Se conserva v0.17. Sin publicación remota.
+
 # Historial
+
+## 0.17 — 2026-12-11
+- Nueva ruta de envolvente normalizada, capítulos 41–43. Seis pares de desarrollo/revisión documentados.
+- Deducción de corrección de cuadrados, centrado por paridad y cota acumulada bajo RH.
+- Factorización de la serie singular y media racional; cota de arcos estrechos bajo GRH.
+- FFT hasta 2^22, 142 aserciones de muestra. No se demuestra O17 ni Goldbach, no se modificó GitHub.
+
+## 0.16 — 2026-12-10
+- 100 ciclos de desarrollo y revisión (131–230), capítulos 36–40. No son 100 teoremas nuevos.
+- Identidades de ortogonalidad (36.1), (36.3) reducen el error agregado L1 de factores omitidos y triviales a O(N^ε).
+- Reconstrucción lineal (36.7), sin pérdida N/sqrt V, bajo GRH. Umbrales asimétricos: error O(N^(17/20+ε)) con dos potencias; O(N^(5/6+ε)) con V=log² N y U=N^(1/3). Nuevo residuo, no mejora demostrada de su valor.
+- Agrupamiento de módulos por inductor y suma parcial de Möbius, nueva cota (38.4) y recorte P33. O16 permanece abierta.
+- Alternativa RH+BV con U casi sqrt N; cota inferior incondicional para el sector rugoso (39.2). Obstrucción de paridad (39.4) y certificado de Chen (39.5).
+- 63.001 grupos de comprobaciones ejecutadas; todas las aserciones pasaron. Sin cálculo de ceros reales, sin cota global positiva, sin revisión independiente, sin umbral efectivo ni publicación remota.
+
 
 ## 0.15 — 2026-12-10
 - 30 ciclos documentados (101–130), capítulos 32–35 y registro RONDA-15.

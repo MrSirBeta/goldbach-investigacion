@@ -1,10 +1,100 @@
+# Goldbach — investigación y migración Lean (v0.21)
+
+**Nueva formalización en desarrollo (sin compilación confirmada).** Consultar [LEAN-README.md](LEAN-README.md), [inventario de los 53 capítulos](formalizacion/INVENTARIO.md) y [estado de la auditoría](formalizacion/ESTADO.md). Goldbach y la desigualdad O20 siguen abiertas.
+
+---
+
 # Goldbach — programa de investigación espectral
 
-**Versión 0.15 · 10 de diciembre de 2026 · Investigación abierta; no es una demostración de Goldbach.**
+**Versión 0.20 · 11 de diciembre de 2026 · Investigación abierta; no es una demostración de Goldbach.**
 
 Proyecto: estudiar Goldbach binaria mediante fórmulas explícitas de Riemann, caracteres de Dirichlet, correlaciones entre ceros y certificados de positividad. Se distingue cuidadosamente entre resultados clásicos, deducciones verificadas algebraicamente, hipótesis y heurísticas. No se reivindica originalidad de los lemas sin revisión bibliográfica especializada. La revisión alterna dos roles simulados (investigador y verificador), no agentes independientes ni una certificación formal.
 
-## Estado actual y prioridad (v0.15)
+## Ronda 20 — Comparacion espectral a dos escalas
+
+Se retoma el archivo ZIP completo de v0.19; se preservan todos los archivos anteriores. Se introduce una ruta puntual alternativa, no una estimacion del complemento angular O19.
+
+Para N par, sobre caracteres impares modulo N y bajo GRH, las sumas de ceros de $L(s,\chi^*)$ y $L(s,(\chi^2)^*)$ con pesos de Mellin $W$ y $V$ satisfacen
+
+$$|\langle Z^W,Y^V\rangle_-|\ll_{W,V}N^{-1/4}\log^2(2N),\quad \|Y^V\|_-^2=\tfrac12J_V\log N+K_V+O_V(N^{-1/4}\log^3(2N)).$$
+
+El peso emparejado $U(t)=2t^{1/4}W(t)$ cancela exactamente tanto el coeficiente de log N como el termino constante de las dos energias de referencia. Bajo GRH,
+
+$$\frac{G_W(N)}N=\underbrace{\|Y^U_{\chi^2}\|_-^2-\|Z^W_\chi\|_-^2}_{\Delta_W(N)}+O_W(N^{-1/4}\log^3(2N)).$$
+
+Objetivo O20: demostrar una cota inferior positiva uniforme para Delta_W que domine el error, por ejemplo Delta_W >= N^(-1/4+delta) para algun 0<delta<1/4. El objetivo sigue abierto. La referencia espectral no mejora el error de la identidad original de caracteres impares; su ventaja es estructural. En la variante O21, mantener la diagonal exacta y sustraer potencias pares de primos da una formula de transferencia con error O(N^(1/3) log^2 N). O22 usa la proyeccion sobre las fibras del mapa chi -> chi^2 para eliminar exactamente el sector de cuadrados en determinadas clases, sin concluir positividad en esas clases.
+
+- [50 — Correlaciones mixtas y momento reescalado](matematica/50-correlaciones-mixtas.md)
+- [51 — Comparacion de energias espectrales](matematica/51-comparacion-espectral.md)
+- [52 — Proyeccion exacta sobre fibras cuadraticas](matematica/52-fibras-cuadraticas.md)
+- [Registro de la ronda](iteraciones/RONDA-20.md) · [Codigo](experimentos/verificar_ronda20.py) · [Resultados](experimentos/RESULTADOS-RONDA-20.txt).
+
+Se ejecutaron 11.434 aserciones numericas auxiliares, todas aprobadas; 255 modulos pares de 4 a 512 y 143 muestras mayores hasta 2^20. No se calcularon ceros reales en esta ronda. Se conserva la condicion GRH, no se afirma originalidad ni se dispone de una auditoria externa. Las afirmaciones historicas sobre anuncios de RH/GRH no se revalidan aqui. No se modifico GitHub.
+
+## Ronda 19 — Certificados racionales y caracteres al cuadrado
+
+La serie singular torcida por $e(an/q)$ admite una descomposición multiplicativa en la que aparecen denominadores $L(2s,\chi^2)$. Sus posibles polos reescalados son $s=\rho_{\chi^2}/2$. Para cada racional fijo, bajo GRH,
+
+$$J_{a/q}(t)=\frac{\mu(q)^2}{\varphi(q)^2t^2}-\frac1{2t}+O_{q,\epsilon}(t^{-1/4-\epsilon}).$$
+
+El residuo secundario $-1/2$ es independiente del racional. El mismo desarrollo con error $O_{q,\epsilon}(t^{-1/2-\epsilon})$ es incondicional. Las proyecciones radiales de los cuadrados espectrales son semidefinidas positivas solo en ciertas clases; no son certificados puntuales.
+
+Bajo GRH, si $h=H/X$, $H\ge1$ y $32HQ^2\le X$, el error integrado sobre arcos de anchura $2h$ con denominadores hasta Q satisface
+
+$$\int_{U(Q,h)}|\mathcal E|\ll Q\sqrt{XH}\log(2X)+HQ^2\log^3(2X).$$
+
+Esto mejora el capítulo 43 al sumar sobre los numeradores antes de estimar. Con $Q=\lfloor\sqrt N/\log^2(2N)\rfloor$, $h=1/N$, se obtiene $G(N)=N\mathfrak S(N)+\mathcal R_{19}(N)+O(N/\log N)$, pero la contribución firmada restante sigue abierta. No se prueba positividad universal ni se suman los ahorros de otras rutas.
+
+- [47 — Serie singular torcida y caracteres al cuadrado](matematica/47-serie-singular-dirichlet.md)
+- [48 — Certificados locales de signo](matematica/48-certificados-racionales.md)
+- [49 — Cota colectiva de arcos racionales](matematica/49-arcos-racionales-promedio.md)
+- [Ronda 19](iteraciones/RONDA-19.md) · [Código](experimentos/verificar_ronda19.py) · [Resultados](experimentos/RESULTADOS-RONDA-19.txt)
+
+La revisión bibliográfica incluye el preprint de T. Z. Liu, *The Goldbach problem and random matrix theory* (10 diciembre 2026), sobre el factor de forma de ceros de caracteres impares. Se documentan seis ciclos de revisión y 55.230 comprobaciones finitas. No se reivindica originalidad, no hay auditoría independiente ni publicación en GitHub.
+
+## Ronda 18 — Las tres frecuencias en una transformada común
+
+La revisión de v0.17 identifica una estructura de cuadrado en la transformada de Laplace del residuo $K_o$. Bajo RH,
+
+$$t\mathcal K(t)=\tfrac12+(\sqrt\pi/2+Z(\log(1/t)))^2+O(t^{1/6}\log^2(2/t)),\quad Z(u)=\sum_\rho\Gamma(\rho)e^{i\gamma u}.$$
+
+La cota $\liminf_{t\to0^+}t\mathcal K(t)\ge1/2$ es incluso incondicional por el término de la serie singular y la identidad de cuadrado. Las frecuencias de pares tienen un residuo de Abel explícito; el modo cero es positivo. La familia $\gamma/2$ pertenece a una escala menor en la transformada de la serie singular. Una perturbación artificial demuestra que estas estimaciones suavizadas no bastan para controlar coeficientes individuales.
+
+Bajo RH, la contribución del residuo de los arcos de radio $\log^{-3}(2N)$ centrados en 0 y 1/2 es $O(N/\log N)$. El complemento firmado sigue abierto; no se ha obtenido margen puntual uniforme ni la envolvente de raíz cuadrada.
+
+- [44 — Laplace, Mellin y residuos de Abel](matematica/44-tres-espectros-Laplace.md)
+- [45 — Arcos centrados ampliados](matematica/45-arcos-centrados-ampliados.md)
+- [46 — Obstrucción y objetivos](matematica/46-obstruccion-y-objetivo-espectral.md)
+- [Ronda 18](iteraciones/RONDA-18.md) · [Código](experimentos/verificar_ronda18.py) · [Resultados](experimentos/RESULTADOS-RONDA-18.txt)
+
+Se documentan seis pares de desarrollo/revisión en esta ronda. Se ejecutaron 4.129 aserciones auxiliares, con ocho ordenadas de ceros calculadas numéricamente (no certificadas) y sumas sobre primos reales. No se modifica GitHub ni se reclama originalidad o una prueba de Goldbach. Los errores de rutas distintas no se suman.
+
+## Nueva ruta: envolvente de Goldbach análoga a Riemann (v0.17)
+
+La propuesta de estudiar el cometa de Goldbach normalizado motiva una ruta paralela, con pesos de primos sin suavizar. Conservamos el historial de 230 ciclos de v0.16 y agregamos una nueva ronda de seis pares desarrollo/revisión, sin reinterpretar este número como progreso hacia la solución.
+
+- [41 — Envolvente y corrección de cuadrados](matematica/41-analog-RH-Goldbach.md): la cota puntual de raíz cuadrada propuesta implica RH y Goldbach eventual. Bajo RH, se deduce de Languasco–Zaccagnini una corrección acumulada de $-4X^{3/2}/3$ para eliminar las potencias de primos. El centrado por paridad da una identidad puntual exacta y $\sum_{N\le X,2|N}K_o(N)=O(X\log^3 X)$.
+- [42 — Serie singular y ceros reescalados](matematica/42-serie-singular-espectral.md): producto de Euler, posibles polos y media aditiva uniforme en frecuencias racionales.
+- [43 — Descomposición angular](matematica/43-arcos-del-error-normalizado.md): bajo GRH se retiran del error los arcos estrechos de denominadores hasta $N^{1/4}$ con cota $O(N^{7/8}\log^2 N+N^{3/4}\log^4N)$. El complemento sigue abierto.
+- [Registro de la ronda](iteraciones/RONDA-17.md) · [Código](experimentos/verificar_ronda17.py) · [Resultados](experimentos/RESULTADOS-RONDA-17.txt).
+
+**Objetivo O17:** para algún $0<\delta<1/2$, demostrar $K_o(N)/\mathfrak S(N)\ge -N+N^{1/2+\delta}$ uniformemente, o la cota angular suficiente del capítulo 43. RH por sí sola no se ha demostrado suficiente. Los resultados son parciales y no se suman al ahorro de la ruta de Vaughan. El experimento llega a 4.194.304 y no es una certificación asintótica.
+
+## Estado histórico y ruta paralela (v0.16)
+
+230 ciclos acumulados según el registro del proyecto; 100 ciclos nuevos (131–230) de desarrollo y revisión, agrupados en diez bloques. La versión conserva todos los archivos históricos del ZIP de v0.15, pero la ruta unilateral nueva usa umbrales distintos. Se han ejecutado 63.001 grupos de comprobaciones finitas, todas las aserciones pasaron. No se han evaluado ceros reales ni certificado cotas asintóticas mediante software.
+
+**Mejora principal bajo GRH:** con $U=\lfloor N^{1/3}\rfloor$, $V=\lceil\log^2(2N)\rceil$, agrupando factores de Euler omitidos y ceros triviales mediante ortogonalidad y utilizando una estimación L1 de la reconstrucción, el error de la ruta unilateral pasa de $N^{9/10+\epsilon}$ a $N^{5/6+\epsilon}$. Tras el nuevo recorte combinado de conductor y altura:
+
+$$G(N)\ge D_NN\mathfrak S(N)-\mathcal Z^{\rm nuevo}_{>Q_H}(N)-O_{W,g,\epsilon}(N^{5/6+\epsilon}).$$
+
+La desigualdad pendiente O16 es $\mathcal Z^{\rm nuevo}_{>Q_H}(N)\le D_NN\mathfrak S(N)-N^{5/6+\eta}$, para algún $0<\eta<1/6$ fijo y todo N par suficientemente grande. No está demostrada. El residuo cambia al cambiar U,V; esta mejora del error auxiliar no constituye una mejora demostrada del margen global. Se conserva una opción de dos umbrales polinómicos con exponente 17/20. O14, con sus parámetros antiguos, sigue como ruta paralela.
+
+En una segunda ruta (RH+BV, U casi sqrt N), se ha demostrado incondicionalmente una cota inferior sublineal para el sector compuesto cuyos factores primos superan U. Queda el sector mixto. Los dos residuos no son el mismo y no se acumulan sus ahorros.
+
+**Leer primero:** [registro 131–230](iteraciones/RONDA-16.md), [errores de Euler y paridad](matematica/36-errores-euler-paridad.md), [umbrales asimétricos](matematica/37-umbrales-asimetricos.md), [corte combinado](matematica/38-mertens-en-inductores.md), [sector rugoso y barrera de paridad](matematica/39-paridad-y-sector-rugoso.md), [auditoría y dependencias](matematica/40-auditoria-y-proximos-objetivos.md). [Resultados de las pruebas](experimentos/RESULTADOS-RONDA-16.txt).
+
+## Estado histórico de la versión 0.15
 
 130 ciclos documentados, incluidos 30 nuevos ciclos de desarrollo, objeción y revisión. Todos los resultados analíticos que necesitan RH o GRH se mantienen explícitamente condicionales. En la ruta de Vaughan, la desigualdad unilateral actual es
 
@@ -56,6 +146,12 @@ El criterio suficiente sigue abierto: demostrar $\mathcal Z_N^{\mathrm{rest}}\le
 | [33-altura-conductor](matematica/33-altura-conductor.md) | Retirada de máscara, selección por banda y nuevo criterio unilateral |
 | [34-diagonales-espectrales](matematica/34-diagonales-espectrales.md) | Módulos próximos, inductores repetidos y criterio de energía O14 |
 | [35-fases-y-barrera-global](matematica/35-fases-y-barrera-global.md) | Derivadas discretas, cotas de núcleo y rutas insuficientes |
+| [36-errores-euler-paridad](matematica/36-errores-euler-paridad.md) | Correcciones agregadas por ortogonalidad y reconstrucción lineal L1 |
+| [37-umbrales-asimetricos](matematica/37-umbrales-asimetricos.md) | Exponente de error 5/6 bajo GRH, opción BV y evaluación de bloques |
+| [38-mertens-en-inductores](matematica/38-mertens-en-inductores.md) | Agrupamiento por inductor, corte de conductores a alturas bajas y O16 |
+| [39-paridad-y-sector-rugoso](matematica/39-paridad-y-sector-rugoso.md) | Cota inferior del sector rugoso, modelos de paridad y certificado de Chen |
+| [40-auditoria-y-proximos-objetivos](matematica/40-auditoria-y-proximos-objetivos.md) | Dependencias, límites de resultados y próximos objetivos |
+| [Ronda 16](iteraciones/RONDA-16.md) | Ciclos 131–230, desarrollo, objeciones y pruebas ejecutadas |
 | [Ronda 15](iteraciones/RONDA-15.md) | Ciclos 101–130, objeciones y pruebas reproducibles |
 | [Ronda 14](iteraciones/RONDA-14.md) | Ciclos 95–100, pruebas y nueva frontera |
 | [Ronda 13](iteraciones/RONDA-13.md) | Ciclos 89–94, revisión y pruebas auxiliares |
@@ -72,7 +168,7 @@ El criterio suficiente sigue abierto: demostrar $\mathcal Z_N^{\mathrm{rest}}\le
 | [Ronda 03](iteraciones/RONDA-03.md) | Intercambio A/B, aceptación y descarte de argumentos |
 | [Agentes](agentes/PROTOCOLO.md) | Reglas para futuras revisiones |
 | [Experimentos](experimentos/README.md) | Código reproducible, pruebas y resultados |
-| [Archivo histórico](archivo/) | Documentos anteriores sin reescribir; en caso de conflicto prevalece la versión 0.15 |
+| [Archivo histórico](archivo/) | Documentos anteriores sin reescribir; para la ruta activa prevalecen los capítulos 36–40 de la versión 0.16 |
 
 ## Resultado central de esta versión
 
