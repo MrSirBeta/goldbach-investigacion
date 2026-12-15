@@ -113,3 +113,58 @@ No se ha auditado de forma independiente el conjunto histórico de demostracione
 - Clay Mathematics Institute, *Millennium Prize Problems Update*, 04-12-2026, https://www.claymath.org/news/millennium-prize-problems-update/ . Consultado el comunicado oficial: reconoce anuncio de RH y describe evaluación y comprensión posteriores. No se usa como certificación de la prueba ni de GRH. Las hipótesis se mantienen expresas.
 
 No se pretende originalidad bibliográfica ni auditoría completa de las pruebas o referencias anteriores.
+
+
+## Ronda 16 (10-12-2026)
+
+- Kevin Ford, *Sieve Methods Lecture Notes*, https://ford126.web.illinois.edu/sieve2023.pdf , teorema 2.5, pp. 19–20. Se revisaron ambas páginas; constante dependiente sólo del número de formas. Aplicación al sector rugoso en P34, no una asintótica.
+- Kevin Ford y James Maynard, *On the theory of prime producing sieves*, https://arxiv.org/abs/2407.14368 (2024). Resumen consultado; contexto sobre necesidad y alcance de rangos de tipo I/II. No se invoca un resultado específico no auditado para nuestros pesos.
+- Terence Tao, *A general parity problem obstruction*, https://terrytao.wordpress.com/2014/11/21/a-general-parity-problem-obstruction/ (2014). Discusión de barrera de paridad para problemas aditivos, incluido Goldbach y Chen.
+- Alexander P. Mangerel, *On a Goldbach-Type Problem for the Liouville Function*, IMRN 2024, no. 16, https://academic.oup.com/imrn/article/2024/16/11865/7704606 . Se consultó la estrategia y se distingue la correlación de λ de la correlación restringida a primos; no se deduce Goldbach.
+- A. Languasco y A. Perelli, referencia 1; resumen institucional https://research.unipd.it/handle/11577/122141 reconsultado. GMC(θ) bajo GRH implica O_ε(X^ε) excepciones en intervalos de longitud X^(2θ); no se deduce una cota puntual sin excepción.
+
+Las noticias y preprints históricos sobre RH/GRH y demostraciones condicionales no se reauditaron en esta ronda. RH y GRH se usan exclusivamente como premisas explícitas. No se atribuye originalidad a los nuevos lemas sin revisión especializada.
+
+## Ronda 17: analogía con RH
+
+- A. Languasco y A. Zaccagnini, *The number of Goldbach representations of an integer*, Proc. AMS (2012), https://arxiv.org/abs/1011.3198. Fórmula acumulada bajo RH; abstract del autor e institucional consultados.
+- G. Bhowmik e I. Z. Ruzsa, *Average Goldbach and the Quasi-Riemann Hypothesis*, Anal. Math. 44 (2018), https://arxiv.org/abs/1711.06442; G. Bhowmik y K. Halupczok, *Asymptotics of Goldbach Representations*, https://arxiv.org/abs/1809.06920. Equivalencia acumulada con RH (Theorem 2 de la segunda referencia).
+- D. A. Goldston y A. I. Suriajaya, *A singular series average and the zeros of the Riemann zeta-function*, Acta Arith. 200 (2021), 71–90, https://arxiv.org/abs/2007.16099. Contexto de los polos de la serie singular.
+- A. Languasco y A. Zaccagnini, *A Cesàro average of Goldbach numbers*, Forum Math. 27 (2015), https://arxiv.org/abs/1206.0251. Solo se utiliza la forma del término doble de ceros de su fórmula suavizada.
+- A. Languasco y A. Perelli, *On Linnik’s theorem on Goldbach numbers in short intervals and related problems*, Ann. Inst. Fourier 44 (1994), DOI 10.5802/aif.1399. El resultado RH de ventanas de orden log² es más fuerte que nuestra deducción directa de (41.6).
+- A. Languasco y A. Perelli, *A pair correlation hypothesis and the exceptional set in Goldbach’s problem*, Mathematika 43 (1996), https://research.unipd.it/handle/11577/122141. La hipótesis GMC controla excepciones, no demuestra positividad universal.
+- J. Pintz, *A new explicit formula in the additive theory of primes with applications I*, Acta Arith. 210 (2023), DOI 10.4064/aa220728-31-3. Fórmula aproximada de arcos mayores, no fórmula completa sin residuo.
+
+Se consultaron fichas y extractos de estas fuentes. Las deducciones de esta ronda no se reivindican como originales; no se realizó una auditoría bibliográfica exhaustiva.
+
+## Ronda 18: tres familias de frecuencias
+
+- A. Languasco y A. Zaccagnini, *A Cesàro average of Goldbach numbers*, https://arxiv.org/abs/1206.0251 , ecuaciones (12)–(15), lema 1. Se utiliza la fórmula explícita de Laplace y Stirling; no se diferencia el error del promedio para obtener un conteo puntual.
+- D. A. Goldston y A. I. Suriajaya, *A singular series average and the zeros of the Riemann zeta-function*, https://arxiv.org/abs/2007.16099 , lemas 2.1–2.2, argumento de desplazamiento bajo RH. La fórmula de Laplace ponderada de 44.3 se deduce del producto; no se asume simplicidad de ceros.
+- A. Languasco y A. Zaccagnini, *The number of Goldbach representations of an integer*, https://arxiv.org/html/1011.3198v1 , lema 1 (Languasco–Perelli), cota cuadrática uniforme en arcos centrados bajo RH. La entrada se usa en 45.2; la estimación de Lambert se desarrolla en 45.2 del repositorio.
+- A. Languasco y A. Perelli, *Pair correlation of zeros, primes in short intervals and exponential sums over primes*, DOI 10.1006/jnth.2000.2511, https://www.research.unipd.it/handle/11577/2457531 . Contexto de Montgomery, no una cota sobre el complemento firmado.
+- G. Bhowmik y J.-C. Schlage-Puchta, *Meromorphic Continuation of the Goldbach generating function*, https://arxiv.org/abs/1002.4806 , antecedente sobre frontera natural de la serie con Mangoldt; no se importa una frontera natural para el residuo de primos impares. El registro de Ronda 18 usa residuos de Abel, no una continuación al otro lado de Re s=1.
+
+No se reivindica novedad bibliográfica ni revisión independiente de todas las pruebas. Se mantienen RH y GRH como hipótesis explícitas.
+
+
+## Referencias consultadas en la ronda 19
+
+- A. Languasco y A. Perelli, *A pair correlation hypothesis and the exceptional set in Goldbach's problem*, Mathematika 43 (1996), 349–361. DOI: https://doi.org/10.1112/S0025579300011827. Se consulta la ecuación (25), p. 360, para la cota cuadrática uniforme de caracteres bajo GRH. Repositorio: https://research.unipd.it/handle/11577/122141.
+- A. Languasco y A. Zaccagnini, *A Cesàro average of Goldbach numbers*, Forum Math. (2015), DOI: https://doi.org/10.1515/forum-2012-0100.
+- D. A. Goldston y A. I. Suriajaya, *A singular series average and the zeros of the Riemann zeta-function*, Acta Arith. 200 (2021), 71–90, DOI: https://doi.org/10.4064/aa200821-24-2.
+- J. Pintz, *A new explicit formula in the additive theory of primes with applications I*, Acta Arith. 210 (2023), 53–94, DOI: https://doi.org/10.4064/aa220728-31-3.
+- G. Bhowmik y L. Grimmelt, *The exceptional set of the Goldbach problem*, Analysis Mathematica 52 (2026), 767–808, DOI: https://doi.org/10.1007/s10476-026-00191-z. Publicado el 23 septiembre 2026.
+- T. Z. Liu, *The Goldbach problem and random matrix theory*, preprint Hexagon 2612.01049v1, 10 diciembre 2026, https://hexagonmath.org/2612.01049v1. El resumen declara una conexión bajo GRH entre Goldbach y estadísticas de ceros de caracteres impares módulo N, y una implicación desde una conjetura refinada del factor de forma. No se ha verificado independientemente la demostración. Es un antecedente especialmente relevante para los capítulos 05 y 48; no confundir su conjetura con un resultado establecido bajo GRH sola.
+
+No se ha realizado una búsqueda exhaustiva de la originalidad de la factorización torcida o de las cotas de la ronda.
+
+
+## Ronda 20 (11 diciembre 2026)
+
+- T. Z. Liu, *The Goldbach problem and random matrix theory*, https://hexagonmath.org/2612.01049v1 (v1, 10 dic 2026). Consultados el resumen y extractos indexados de la introduccion, incluida (1.2). Utiliza energia sobre caracteres impares; la conjetura refinada del factor de forma implica Hardy-Littlewood. No se ha auditado su prueba completa. La identidad impar (50.1) no se reivindica como original.
+- D. A. Goldston y A. I. Suriajaya, *A singular series average and the zeros of the Riemann zeta-function*, Acta Arith. 200 (2021), 71-90, https://arxiv.org/abs/2007.16099 ; https://doi.org/10.4064/aa200821-24-2 . Antecedente de frecuencias reescaladas en la serie singular; no identifica los coeficientes de esa serie con Y de 50.
+- NIST DLMF, 25.15, https://dlmf.nist.gov/25.15 : funciones L primitivas, ecuacion funcional y ceros. La formula (50.4) se deduce mediante Mellin con soporte fijo y el contorno descrito; no depende de la validez del preprint de Liu.
+- Identidad clasica de Jacobi r_2(N)=4 sum_{d|N} chi_4(d), usada solo para la cota O(tau(N)).
+
+No se vuelve a validar el historial de anuncios de RH/GRH de las rondas anteriores. Todas las deducciones de 50-52 que usan GRH son condicionales. La novedad bibliografica del peso emparejado y de la comparacion O20 no se ha establecido.
