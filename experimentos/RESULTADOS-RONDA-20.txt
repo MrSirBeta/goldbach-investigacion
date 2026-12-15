@@ -1,0 +1,33 @@
+I0 = 0.245845203228; I1 = -0.174060645063; J_U/2 = 0.245845203228; K_U = -0.174060645063
+
+Scale | samples | mean abs comparator error | max abs error | mean G_prime/N
+   1024 | 23 | 0.39845888 | 1.42939139 | 0.46315895
+   4096 | 24 | 0.20525612 | 0.52448564 | 0.42743510
+  16384 | 24 | 0.22511092 | 0.47048118 | 0.51882013
+  65536 | 24 | 0.15041223 | 0.36217273 | 0.43147244
+ 262144 | 24 | 0.11311773 | 0.36087066 | 0.48925938
+ 524288 | 24 | 0.10129266 | 0.42954107 | 0.53038444
+
+Passed checks:
+odd cardinality: 255
+orthogonality: 255
+odd energy identity: 1275
+mixed square identity: 255
+mixed matched weight identity: 255
+square removal: 255
+disjoint supports: 255
+reflection after removing squares: 255
+odd energy correction: 255
+prime power removal sign: 255
+square-square local obstruction: 192
+square fiber constant: 6252
+fiber projection identity: 255
+half-sector vanishes on complement: 255
+reflection preserves H: 255
+Goldbach separates across H: 255
+matched energy comparison exact: 255
+matched weight log coefficient: 1
+matched weight constant coefficient: 1
+arithmetic proxy energy nonnegative: 143
+TOTAL: 11434
+No failed assertions. Numerical algebra only; no GRH or pointwise bound verified.

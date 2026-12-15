@@ -66,3 +66,34 @@ Ejecutar `python experimentos/verificar_ronda14.py` (SciPy requerido). Comprueba
 ## Ronda 15
 
 Desde la raíz: `python3 experimentos/verificar_ronda15.py`. Sólo biblioteca estándar. Semilla fija. Resultado: 9.333 grupos de comprobaciones, todas las aserciones pasaron. Incluye Parseval multiplicativo y Gram local (complejo en punto flotante, Gram exacto entero), coprimalidad con primos reales, conteo de inductores por inversión, identidades de inclusión-exclusión de matrices Gram sintéticas, derivadas racionales exactas, presupuesto de exponentes de corte y coeficientes de Vaughan en semiprimos reales. La salida reproducible se conserva en `RESULTADOS-RONDA-15.txt`. No evalúa ceros reales ni prueba GRH, la cota global, O14 o Goldbach. Los datos sintéticos no representan estadísticas de funciones L reales.
+
+
+## Ronda 16 — 100 ciclos (131–230)
+
+```bash
+python experimentos/verificar_ronda16.py
+```
+
+Salida: [RESULTADOS-RONDA-16.txt](RESULTADOS-RONDA-16.txt). 63.001 grupos de comprobación ejecutados, todas las aserciones pasaron. Se usan caracteres de módulos libres de cuadrados, raíces de unidad en coma flotante con tolerancia, fracciones exactas para factores locales y exponentes, siete identidades vectoriales de Vaughan hasta n=30.000, 280 convoluciones ponderadas con un mismo N, y comprobaciones de λ y coeficientes rugosos. La ventana sintética de la prueba de factores omitidos no es la ventana Gevrey de la teoría: sólo prueba la identidad de ortogonalidad. Los pesos triangulares de la convolución comprueban la identidad para un peso de soporte central, no la evaluación asintótica con w_N. Se conserva la salida real del script. No hay cálculo de ceros reales ni verificación de RH, GRH, O14 u O16.
+
+## Ronda 17
+Ejecutar `OPENBLAS_NUM_THREADS=1 python experimentos/verificar_ronda17.py` (NumPy, SciPy). El script usa FFT de pesos primos y von Mangoldt y compara 142 valores con sumas directas. La serie singular se evalúa con una aproximación numérica fija de C2. No es aritmética de intervalos ni una prueba rigurosa de los coeficientes por FFT. La tabla incluye el máximo y RMS de los errores normalizados, sin ajustar exponentes.
+
+## Ronda 18
+
+`python experimentos/verificar_ronda18.py` (numpy, scipy, mpmath). Usa una criba hasta 48*65536, coeficientes finitos de convolucion, evaluacion de las ocho primeras ordenadas mediante mpmath y cuadratura de un nucleo periodico. Resultados en `RESULTADOS-RONDA-18.txt`. Las sumas de Laplace se truncan en 48X y se calculan en doble precision; las aproximaciones de ceros no son certificadas. No es una prueba numerica de la envolvente puntual.
+
+
+## Ronda 19
+
+Ejecutar `python experimentos/verificar_ronda19.py` desde la raíz (requiere NumPy). Comprueba identidades de Euler, residuos locales racionales, descomposición por gcd, proyecciones DFT, signos de reflexión y núcleo de Poisson. Evalúa t*(J_a/q-M_q²/t²) truncando en n=40X para X hasta 65.536, q=1,2,3,4,5,6,8,12. 55.230 comprobaciones, de las cuales 32 son finitud de evaluaciones radiales. Las otras son identidades o pruebas de signo finitas, varias en aritmética racional exacta. Los datos ilustran la fórmula, no certifican tasas asintóticas, constantes efectivas, GRH ni Goldbach.
+
+
+## Ronda 20
+
+```bash
+python -m pip install numpy sympy
+OPENBLAS_NUM_THREADS=1 python experimentos/verificar_ronda20.py
+```
+
+[RESULTADOS-RONDA-20.txt](RESULTADOS-RONDA-20.txt). Se construyen las tablas completas de caracteres mediante CRT para los modulos pares de 4 a 512. Se verifica la ortogonalidad impar, las correcciones de cuadrados, las fibras del mapa de cuadrado y el peso emparejado mediante cuadratura independiente. Se ensayan comparadores **aritmeticos**, no espectros calculados a partir de ceros, en 143 muestras hasta 2^20; se registra su error absoluto frente al conteo de primos ponderado. Las 11.434 aserciones numericas fueron aprobadas. No se certifican las cotas asintoticas ni se verifica GRH. Los errores observados no son monotonos ni garantizan positividad para todos los N.
