@@ -1,0 +1,4 @@
+Lean source files: 15
+Declarations by lexical scan: {'theorem': 67, 'def': 160, 'example': 8, 'structure': 3, 'abbrev': 10}
+Source policy and local import paths: PASS
+Lean elaboration/kernel build: NOT checked by this script
