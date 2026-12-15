@@ -12,6 +12,13 @@ jobs:
       - uses: actions/checkout@v4
       - name: Source policy (no admitted proofs)
         run: python3 scripts/check_lean_sources.py
+      - name: Resolve Lake dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/lake" update --keep-toolchain
       - uses: leanprover/lean-action@v1
       - name: Inspect theorem dependencies
         shell: bash
