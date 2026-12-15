@@ -197,3 +197,46 @@ Prioridad: analizar la suma discreta firmada sobre q>Q y alturas del corte (31.4
 | L78 | Contraste GMC / Clay | Revisión de alcance; no certifica GRH |
 
 Prioridad: trabajar directamente sobre el signo de (33.4), o controlar O14 para los módulos alejados y órbitas primitivas distintas. No volver a tomar valores absolutos de cada pareja de ceros esperando un ahorro suficiente: L76 cuantifica el coste de esa operación. No se necesita mejorar el conjunto excepcional antes de abordar la cota puntual. La solución de la desigualdad, su umbral efectivo y la revisión independiente siguen abiertas. Las afirmaciones históricas se mantienen identificadas como tales, no se supone que toda su literatura o cada prueba haya sido revalidada en esta ronda.
+
+
+## Actualización v0.16 — ruta lineal y 100 ciclos de revisión
+
+| ID | Resultado | Estado |
+|---|---|---|
+| L79–L81 | Factores Euler y ceros triviales: identidad y error agregado O(N^ε) | Incondicional para las correcciones indicadas |
+| L82/P32 | Reconstrucción firmada, sin pérdida N/√V | Bajo GRH |
+| L83/O15 | Umbrales asimétricos y error N^(5/6+ε), o N^(17/20+ε) con dos potencias | Reducción bajo GRH; desigualdad pendiente |
+| L84–L85 | Bloques pequeños de μ y variante de BV | Cotas parciales bajo GRH o RH+BV según opción |
+| L86–L88/P33 | Agrupamiento por inductor y corte conjunto | Bajo GRH; no acota banda alta |
+| O16 | Z_nuevo <= D_N N S(N) − N^(5/6+η), 0<η<1/6 | ABIERTA |
+| L89/P34 | Cota inferior sublineal del sector rugoso para U casi √N | Incondicional; resto mixto abierto |
+| L90–L91 | Modelos de paridad y certificado para candidatos de Chen | Identidades; (39.4) bajo RH; no concluye Goldbach |
+
+Prioridad: cota firmada de correlaciones entre caracteres grandes de la banda H≈L, bajo los nuevos parámetros, o cota del resto mixto en la variante RH+BV. O14 se mantiene como alternativa con los parámetros anteriores. No sumar las ganancias de rutas que reorganizan el mismo residuo. No confundir el menor error determinista con una mejora de la cota inferior total. El registro RONDA-16 contiene los ciclos 131–230, incluidos los intentos fallidos. Sin umbral efectivo, ni solución, ni auditoría integral independiente.
+
+## Ruta paralela de v0.17
+Consultar capítulos 41–43 para la envolvente de raíz cuadrada, el criterio O17 y la contribución angular bajo GRH. La cota inferior puntual del residuo sigue abierta. No combinar los errores de esta ruta y de O16.
+
+## Actualización v0.18
+
+El capítulo 44 da la forma cuadrática de la transformada real de K_o bajo RH, una cota liminf tK(t)>=1/2 (incluso incondicional), y residuos de Abel con modo cero positivo. El capítulo 45 retira del error puntual la contribución de los arcos 0 y 1/2 de radio log^-3 N, O(N/log N) bajo RH. El capítulo 46 muestra que las escalas suavizadas no detectan necesariamente excepciones aisladas. Sigue abierto el complemento firmado de (45.4) y la envolvente fuerte O17. No combinar estos ahorros con O16.
+
+
+## Frontera de la ronda 19
+
+Los capítulos [47](47-serie-singular-dirichlet.md), [48](48-certificados-racionales.md) y [49](49-arcos-racionales-promedio.md) conectan las frecuencias reescaladas con caracteres cuadrados y mejoran el control colectivo de los arcos racionales. Bajo GRH, con Q=floor(sqrt(N)/log²(2N)), h=1/N, se tiene G(N)=N S(N)+R_19(N)+O(N/log N). Objetivo O19: demostrar R_19(N)>=-(1-c)N S(N) uniformemente con c>0 fijo. Sigue abierto. La longitud de los arcos retirados es O(log^-4 N); no se ha demostrado una mejora del margen global. No extrapolar las expansiones radiales de módulo fijo a módulos crecientes ni sumar ahorros de otras rutas. Comparar con el preprint de Liu (2026) sobre factores de forma de caracteres impares.
+
+
+## Ronda 20: comparacion de dos espectros
+
+| Resultado | Estado |
+|---|---|
+| (50.1), (50.2), (50.3) | Identidades incondicionales y cota de cuadrados por divisores |
+| (50.4) | Formula explicita uniforme de pesos compuestos, con correcciones Euler y triviales |
+| (50.6), (50.7) | Correlacion mixta y segundo momento reescalado bajo GRH |
+| (51.3), O20 | Identidad comparativa bajo GRH; cota inferior de Delta_W ABIERTA |
+| (51.4), O21 | Variante con diagonal exacta y error N^(1/3) log^2 N; margen ABIERTO |
+| (52.1), (52.2) | Proyeccion exacta sobre el subgrupo de cuadrados y -1 |
+| (52.3), O22 | Criterio parcial para complemento no vacio; positividad ABIERTA |
+
+Prioridad: obtener una comparacion direccional entre los factores de forma impares originales y los reescalados con pesos emparejados, para todos los N pares (O20). La cota mixta no controla el deficit de segundo orden. El error normalizado de (51.3) es mayor que el de (51.1), y la ventaja es una referencia espectral explicita. No acumular los ahorros de O19 y O20. Los ceros de chi^2 no son los ceros de chi divididos por dos, y la contribucion de polos en 47 no tiene los mismos coeficientes Mellin. No se ha establecido un umbral efectivo ni se ha realizado auditoria independiente.
